@@ -1,0 +1,17 @@
+Problem Framing Document
+========================
+
+Business Problem:
+Predict customer response to marketing campaigns to optimize spend and increase conversion rates.
+
+Task Type:
+Binary Classification (Target: Response)
+
+Evaluation Metrics:
+- AUC-ROC
+- F1-Score
+- Accuracy
+
+Business KPIs:
+- Conversion Rate Improvement
+- Cost per Acquisition (CPA)

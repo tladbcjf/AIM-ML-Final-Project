@@ -1,0 +1,15 @@
+Bias and Fairness Analysis
+==========================
+
+1. Fairness Audit (Positive Prediction Rates):
+- Income Group: {'High': 0.14414414414414414, 'Low': 0.07079646017699115}
+- Age Group: {'Older': 0.08928571428571429, 'Younger': 0.13690476190476192}
+
+Observation: Higher income groups show a higher positive prediction rate, which aligns with business intuition but may require monitoring for exclusion bias.
+
+2. Explainability (SHAP):
+- SHAP analysis confirms that 'Recency' and 'Total_Mnt' are the most influential local drivers for specific customer predictions.
+
+3. Mitigation Strategies:
+- Monitor model performance on 'Low Income' groups to ensure they aren't systematically ignored.
+- Collect more data for under-represented high-response sub-segments.
